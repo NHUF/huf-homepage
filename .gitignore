@@ -1,0 +1,18 @@
+node_modules/
+data/
+.preview-data-*/
+.env
+npm-debug.log*
+
+# Lokale statische Ursprungsseite mit privaten Links und Assets.
+index.html
+intern.html
+extern.html
+script.js
+style-15.css
+alt/
+logos/
+
+# Lokale Build- und Installationsartefakte.
+release/
+*.tar.gz
